@@ -133,7 +133,7 @@
   /* ---------- Contact form -> Formspree email ---------- */
   var form = document.getElementById("contactForm");
   if (form) {
-    var FORM_ENDPOINT = "https://formspree.io/f/xjyvewew";
+    var FORM_ENDPOINT = "https://formspree.io/f/mjyrvqav";
     var statusEl = document.getElementById("formStatus");
     var sendBtn = document.getElementById("f-send");
 
